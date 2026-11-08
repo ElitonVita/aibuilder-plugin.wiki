@@ -5,6 +5,7 @@
 - [[Commands]]
 - [[Configuration]]
 - [[Models]]
+- [[Custom-Models]]
 - [[Safety]]
 
 ### Português
@@ -14,6 +15,7 @@
 - [[Comandos-PT]]
 - [[Configuração-PT]]
 - [[Modelos-PT]]
+- [[Modelos-Personalizados-PT]]
 - [[Segurança-PT]]
 
 ### Links

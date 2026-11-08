@@ -46,6 +46,7 @@ Screenshots de um servidor Paper ao vivo (ver pasta `examples/` do repositório)
 - [[Comandos-PT]] — lista completa de comandos e exemplos
 - [[Configuração-PT]] — todas as opções com padrão e máximo permitido
 - [[Modelos-PT]] — modelos integrados, pacotes extras e como criar os seus
+- [[Modelos-Personalizados-PT]] — crie JSONs com qualquer IA externa e visualize em 3D
 - [[Segurança-PT]] — comportamento seguro e limitações
 
 ## Links

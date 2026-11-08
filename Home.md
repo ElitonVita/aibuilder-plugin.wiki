@@ -46,6 +46,7 @@ Screenshots from a live Paper server (see the `examples/` folder in the reposito
 - [[Commands]] — full command list with examples
 - [[Configuration]] — every option with default and maximum allowed value
 - [[Models]] — built-in models, extra packs, and how to make your own
+- [[Custom-Models]] — create JSONs with any external AI and preview them in 3D
 - [[Safety]] — safe behavior and limitations
 
 ## Links

@@ -1,5 +1,7 @@
 # Comandos
 
+[English](Commands) | **Português**
+
 Todos os comandos podem começar com `/builder`, `/aibuilder` ou o alias legado `/construtor`. Um comando pode mirar um construtor pelo nome, ex.: `/builder alfred status`. Sem nome, usa o construtor selecionado. Nomes: Alfred, Bruce, Clark, Diana e Tony. Pedidos por chat usam `@<nome-do-construtor> <pedido>`.
 
 | Comando | Uso |

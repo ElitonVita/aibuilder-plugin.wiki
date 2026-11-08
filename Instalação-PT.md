@@ -1,5 +1,6 @@
 # Instalação
 
+[English](Installation) | **Português**
 ## Requisitos
 
 - Servidor **Paper** (desenvolvido e testado no Paper 26.3; `api-version: '1.21'`)

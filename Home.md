@@ -1,21 +1,23 @@
 # AIBuilder Wiki
 
-**AIBuilder** é um plugin **Paper** que permite aos jogadores guiar NPCs construtores nomeados. Os construtores colocam modelos integrados originais **sem nenhum serviço de IA**, ou planejam construções personalizadas através do **OpenRouter** — e **todo plano de IA precisa de confirmação do jogador** antes de começar a construção.
+**English** | [Português](Home-PT)
 
-## Principais recursos
+**AIBuilder** is a **Paper** plugin that lets players guide named builder NPCs. Builders place original built-in models **without any AI service**, or plan custom builds through **OpenRouter** — and **every AI plan needs player confirmation** before construction starts.
 
-- **NPCs construtores nomeados** (Alfred, Bruce, Clark, Diana, Tony) que caminham e voam até o local da obra
-- **7 modelos integrados originais** que funcionam sem chave de IA
-- **+57 construções extras** em pacotes baixáveis (monumentos, castelos, vilas)
-- **Construções personalizadas de IA** via OpenRouter (com sua própria chave)
-- **Confirmação obrigatória** de cada plano antes de construir (botões verdes/vermelhos no chat)
-- **Preparação de terreno**: limpar, nivelar e deep clean/level com preview
-- **Controles parentais** (horário permitido, limite diário) para servidores familiares
-- **Interface bilíngue EN/PT**, editável em arquivos de idioma
+## Key features
 
-## Galeria
+- **Named builder NPCs** (Alfred, Bruce, Clark, Diana, Tony) that walk and fly to the build site
+- **7 original built-in models** that work without an AI key
+- **+57 extra constructions** in downloadable packs (monuments, castles, villages)
+- **AI custom builds** via OpenRouter (with your own key)
+- **Mandatory confirmation** of every plan before building (green/red chat buttons)
+- **Terrain preparation**: clean, level, and deep clean/level with preview
+- **Parental controls** (allowed hours, daily limit) for family servers
+- **Bilingual EN/PT interface**, editable via language files
 
-Screenshots de um servidor Paper ao vivo (ver pasta `examples/` do repositório):
+## Gallery
+
+Screenshots from a live Paper server (see the `examples/` folder in the repository):
 
 ![AIBuilder builder NPC](https://raw.githubusercontent.com/ElitonVita/aibuilder-plugin/main/examples/2026-11-08_21.07.30.jpg)
 ![Selection and build preview](https://raw.githubusercontent.com/ElitonVita/aibuilder-plugin/main/examples/2026-11-08_21.08.21.jpg)
@@ -32,21 +34,21 @@ Screenshots de um servidor Paper ao vivo (ver pasta `examples/` do repositório)
 ![World overview](https://raw.githubusercontent.com/ElitonVita/aibuilder-plugin/main/examples/2026-11-08_21.18.53.jpg)
 ![Village build](https://raw.githubusercontent.com/ElitonVita/aibuilder-plugin/main/examples/2026-11-08_21.19.06.jpg)
 
-## Requisitos
+## Requirements
 
-- Servidor **Paper** (desenvolvido/testado no Paper 26.3; `api-version: '1.21'`)
+- **Paper** server (developed and tested on Paper 26.3; `api-version: '1.21'`)
 - **Java 25**
-- Sem dependências obrigatórias. **Opcionais:** GriefPrevention (proteção de claims), CoreProtect (histórico de blocos), chave de API OpenRouter (apenas para construções de IA personalizadas)
+- No hard dependencies. **Optional:** GriefPrevention (claim protection), CoreProtect (block history), OpenRouter API key (only for custom AI builds)
 
-## Documentação
+## Documentation
 
-- [[Instalação]] — passo a passo para instalar e configurar
-- [[Comandos]] — lista completa de comandos e exemplos
-- [[Configuração]] — todas as opções com padrão e máximo permitido
-- [[Modelos]] — modelos integrados, pacotes extras e como criar os seus
-- [[Segurança]] — comportamento seguro e limitações
+- [[Installation]] — step-by-step install and setup
+- [[Commands]] — full command list with examples
+- [[Configuration]] — every option with default and maximum allowed value
+- [[Models]] — built-in models, extra packs, and how to make your own
+- [[Safety]] — safe behavior and limitations
 
 ## Links
 
-- [Repositório](https://github.com/ElitonVita/aibuilder-plugin)
-- [README completo (EN/PT)](https://github.com/ElitonVita/aibuilder-plugin/blob/main/README.md)
+- [Repository](https://github.com/ElitonVita/aibuilder-plugin)
+- [Full README (EN/PT)](https://github.com/ElitonVita/aibuilder-plugin/blob/main/README.md)

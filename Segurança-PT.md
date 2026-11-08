@@ -1,5 +1,7 @@
 # Segurança e comportamento
 
+[English](Safety) | **Português**
+
 - Somente o dono do construtor ou um operador pode controlá-lo. A permissão global `aibuilder.use` tem padrão para operadores; conceda de propósito se jogadores comuns puderem usá-lo.
 - Trabalhos gerados por IA são verificados quanto a dimensões, materiais, área, orçamento de blocos e proteções do servidor. Jogadores confirmam cada plano antes de ele rodar.
 - Zonas de construção, altura/bordas do mundo e a exclusão de spawn continuam valendo. Claims do GriefPrevention permanecem protegidos; uma integração de claim quebrada falha fechada.

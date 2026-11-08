@@ -1,5 +1,6 @@
 # Modelos
 
+[English](Models) | **Português**
 ## Modelos integrados (sem chave de IA)
 
 Compilados no plugin e funcionam imediatamente:

@@ -1,5 +1,7 @@
 # Configuração
 
+[English](Configuration) | **Português**
+
 Edite `plugins/AIBuilder/config.yml` e rode `/builder reload`. Padrões principais (com o **máximo permitido** de cada opção):
 
 | Opção | Padrão | Máximo (permitido) | Significado |

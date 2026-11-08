@@ -44,7 +44,7 @@ The plugin generates **`plugins/AIBuilder/prebuilts/preview/index.html`** automa
 - Refreshes automatically every 5 seconds when a JSON changes in `prebuilts/`
 - Large models may use a clearly labelled visual sample; the build itself is never reduced
 
-> **Try it now:** a standalone copy of the preview is included in this wiki repository at [`preview-demo/`](https://github.com/ElitonVita/aibuilder-plugin.wiki/preview-demo) — download `index.html` and `data.js`, open `index.html` in your browser, and you will see the `Abrigo de Madeira` example below rendered live. (This is a demo with baked-in data; on your server the plugin generates `data.js` itself.)
+> **Try it now:** a live, working copy of the preview is at https://elitonvita.github.io/aibuilder-plugin/preview-demo/ — open it and you will see the `Abrigo de Madeira` example rendered in 3D (rotate, height slider, light and night-view toggles). This is a demo with baked-in data; on your server the plugin generates its own `data.js` at `plugins/AIBuilder/prebuilts/preview/index.html`.
 
 ## 4. Build it in game
 
